@@ -1,0 +1,329 @@
+{
+  "issued_for": "2026-12-29",
+  "predictions": [
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000001",
+      "horizon": 1,
+      "predicted": 8.358789443969727,
+      "expected": 7.424177108060189,
+      "ratio": 1.1258876670513234,
+      "region": "North East"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000002",
+      "horizon": 1,
+      "predicted": 21.040332794189453,
+      "expected": 19.067627288520384,
+      "ratio": 1.1034583630054868,
+      "region": "North West"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000003",
+      "horizon": 1,
+      "predicted": 30.461658477783203,
+      "expected": 26.62926917429463,
+      "ratio": 1.1439164281379528,
+      "region": "Yorkshire and The Humber"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000004",
+      "horizon": 1,
+      "predicted": 18.338031768798828,
+      "expected": 15.85564209191793,
+      "ratio": 1.1565619142063153,
+      "region": "East Midlands"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000005",
+      "horizon": 1,
+      "predicted": 22.399322509765625,
+      "expected": 19.480852309356603,
+      "ratio": 1.1498122440468013,
+      "region": "West Midlands"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000006",
+      "horizon": 1,
+      "predicted": 20.957439422607422,
+      "expected": 18.18684504444631,
+      "ratio": 1.1523405720667952,
+      "region": "East of England"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000007",
+      "horizon": 1,
+      "predicted": 32.40342712402344,
+      "expected": 29.844468707767472,
+      "ratio": 1.0857431385799794,
+      "region": "London"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000008",
+      "horizon": 1,
+      "predicted": 24.729249954223633,
+      "expected": 21.83296703796382,
+      "ratio": 1.1326564049322143,
+      "region": "South East"
+    },
+    {
+      "date": "2026-12-30",
+      "ons_code": "E12000009",
+      "horizon": 1,
+      "predicted": 15.52822494506836,
+      "expected": 13.378916460151595,
+      "ratio": 1.1606489203605066,
+      "region": "South West"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000001",
+      "horizon": 4,
+      "predicted": 7.655044078826904,
+      "expected": 7.067889575236347,
+      "ratio": 1.0830735253204524,
+      "region": "North East"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000002",
+      "horizon": 4,
+      "predicted": 18.891677856445312,
+      "expected": 17.47848308313044,
+      "ratio": 1.0808533993821716,
+      "region": "North West"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000003",
+      "horizon": 4,
+      "predicted": 27.720069885253906,
+      "expected": 25.53937796520289,
+      "ratio": 1.0853854750504177,
+      "region": "Yorkshire and The Humber"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000004",
+      "horizon": 4,
+      "predicted": 16.748979568481445,
+      "expected": 15.518851744308442,
+      "ratio": 1.0792666780017506,
+      "region": "East Midlands"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000005",
+      "horizon": 4,
+      "predicted": 19.719223022460938,
+      "expected": 18.315906217018064,
+      "ratio": 1.0766173832086448,
+      "region": "West Midlands"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000006",
+      "horizon": 4,
+      "predicted": 17.994770050048828,
+      "expected": 16.818919107804554,
+      "ratio": 1.0699123965522042,
+      "region": "East of England"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000007",
+      "horizon": 4,
+      "predicted": 30.279613494873047,
+      "expected": 28.017600687859296,
+      "ratio": 1.080735421716319,
+      "region": "London"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000008",
+      "horizon": 4,
+      "predicted": 22.314550399780273,
+      "expected": 20.75748178130642,
+      "ratio": 1.0750124044370404,
+      "region": "South East"
+    },
+    {
+      "date": "2026-12-31",
+      "ons_code": "E12000009",
+      "horizon": 4,
+      "predicted": 13.812650680541992,
+      "expected": 12.7707070435791,
+      "ratio": 1.0815885630613353,
+      "region": "South West"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000001",
+      "horizon": 4,
+      "predicted": 7.654279708862305,
+      "expected": 7.016943406391866,
+      "ratio": 1.0908281947792078,
+      "region": "North East"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000002",
+      "horizon": 4,
+      "predicted": 18.598358154296875,
+      "expected": 17.19916064435584,
+      "ratio": 1.0813526624277565,
+      "region": "North West"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000003",
+      "horizon": 4,
+      "predicted": 28.275760650634766,
+      "expected": 25.905750797340023,
+      "ratio": 1.0914858585584053,
+      "region": "Yorkshire and The Humber"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000004",
+      "horizon": 4,
+      "predicted": 16.928001403808594,
+      "expected": 15.538818522616175,
+      "ratio": 1.0894008047761492,
+      "region": "East Midlands"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000005",
+      "horizon": 4,
+      "predicted": 18.474361419677734,
+      "expected": 17.048014069585907,
+      "ratio": 1.0836664812845542,
+      "region": "West Midlands"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000006",
+      "horizon": 4,
+      "predicted": 18.580211639404297,
+      "expected": 17.162525537803123,
+      "ratio": 1.082603582932972,
+      "region": "East of England"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000007",
+      "horizon": 4,
+      "predicted": 29.643577575683594,
+      "expected": 27.262999997678257,
+      "ratio": 1.087318988306792,
+      "region": "London"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000008",
+      "horizon": 4,
+      "predicted": 21.680509567260742,
+      "expected": 19.97058509852032,
+      "ratio": 1.0856221517949975,
+      "region": "South East"
+    },
+    {
+      "date": "2027-01-01",
+      "ons_code": "E12000009",
+      "horizon": 4,
+      "predicted": 16.46905517578125,
+      "expected": 15.215441690233725,
+      "ratio": 1.0823908704768115,
+      "region": "South West"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000001",
+      "horizon": 4,
+      "predicted": 7.822559356689453,
+      "expected": 7.033324673951516,
+      "ratio": 1.1122136001571108,
+      "region": "North East"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000002",
+      "horizon": 4,
+      "predicted": 17.855934143066406,
+      "expected": 16.136627661447555,
+      "ratio": 1.1065468273601238,
+      "region": "North West"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000003",
+      "horizon": 4,
+      "predicted": 26.463132858276367,
+      "expected": 23.861115359423263,
+      "ratio": 1.109048443866037,
+      "region": "Yorkshire and The Humber"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000004",
+      "horizon": 4,
+      "predicted": 15.99958610534668,
+      "expected": 14.426218987754778,
+      "ratio": 1.1090630274590594,
+      "region": "East Midlands"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000005",
+      "horizon": 4,
+      "predicted": 19.03301429748535,
+      "expected": 17.21922867435782,
+      "ratio": 1.105334893764931,
+      "region": "West Midlands"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000006",
+      "horizon": 4,
+      "predicted": 17.438617706298828,
+      "expected": 15.82988829405049,
+      "ratio": 1.1016260748253646,
+      "region": "East of England"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000007",
+      "horizon": 4,
+      "predicted": 26.245601654052734,
+      "expected": 23.778306458136523,
+      "ratio": 1.1037624441530378,
+      "region": "London"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000008",
+      "horizon": 4,
+      "predicted": 21.445125579833984,
+      "expected": 19.47699615424597,
+      "ratio": 1.1010489199670024,
+      "region": "South East"
+    },
+    {
+      "date": "2027-01-02",
+      "ons_code": "E12000009",
+      "horizon": 4,
+      "predicted": 13.950033187866211,
+      "expected": 12.652805527138414,
+      "ratio": 1.102524903109072,
+      "region": "South West"
+    }
+  ]
+}
